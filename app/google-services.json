@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "253788281444",
+    "project_id": "lab-test-de57f",
+    "storage_bucket": "lab-test-de57f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:253788281444:android:bf204b6e887c78b9789d71",
+        "android_client_info": {
+          "package_name": "com.example.labtest"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA22O7oKA0WbJnLG0VZoAid--QJe_HnKu8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
